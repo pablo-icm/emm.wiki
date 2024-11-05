@@ -7,7 +7,7 @@ Normally, you would like to add or edit the following items: Author profile, pub
 ![general-view](https://github.com/pablo-icm/emm/blob/main/static/images/wiki/general-view.png)  
 
 ## Basic editing of website pages
-- Edit your [personal profile](author-edit) (text and picture)  
-- Add new/edit [journal publication](journal-edit) items  
+- Edit your [personal profile](author) (text and picture)  
+- Add new/edit [journal publication](journal) items  
 - Add new/edit [thesis](thesis) items  
 - Add new/edit [project](project) items  
