@@ -9,5 +9,5 @@ Normally, you would like to add or edit the following items: Author profile, pub
 ## Basic editing of website pages
 - Edit your [personal profile](author-edit) (text and picture)  
 - Add new/edit [journal publication](journal-edit) items  
-- Add new/edit [thesis](thesis-edit) items  
+- Add new/edit [thesis](thesis) items  
 - Add new/edit [project](project) items  
