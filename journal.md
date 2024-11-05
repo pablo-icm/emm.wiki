@@ -21,12 +21,12 @@ Then you will have to add the folder name, and when you add a final `/` a new fi
 
 <br><br>
 
-Then add the information following the [publication](publicationTemplate) template and [commit](commitChanges) changes. 
+Then add the information following the [publication template](journalTemplate) and [commit](commitChanges) changes. 
 
 ### The `cite.bib` file
 You may add a `cite.bib` file for each one of your papers. This step is optional, but will add a "Cite" button below your paper reference that users can click and download a bibtex record of your paper for their bibliography manager programs (Zotero, Mendeley...). This file can be obtained from your reference manager program.
 
 ## Edit an existing paper  
 
-Just navigate to the `index.md` or `cite.bib` file that you want to edit and click the "Edit" button at the upper right corner (pencil icon). After following the [publication](publicationTemplate) template guidelines, just click [commit](commitChanges) changes.  
+Just navigate to the `index.md` or `cite.bib` file that you want to edit and click the "Edit" button at the upper right corner (pencil icon). After following the [publication template](journalTemplate) guidelines, just click [commit](commitChanges) changes.  
 
