@@ -25,7 +25,7 @@ links:
 - name: "URL"
   url: "http://hdl.handle.net/XXXXXXXX"
 ---
-
+```
 
 ## Things that may break the thesis record (and even the website)
 
