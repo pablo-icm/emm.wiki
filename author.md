@@ -18,7 +18,7 @@ The default view is to see the different fields of the `_index.md` file in a tab
 
 <br><br>
 
-Add or edit the content of the file following the [author template guide](https://github.com/pablo-icm/emm/wiki/author/_edit#author-template) and when you are done, click on `Commit changes` (green button).  
+Add or edit the content of the file following the [author template guide](https://github.com/pablo-icm/emm/wiki/author#author-template) and when you are done, click on `Commit changes` (green button).  
 
 <br>
 
