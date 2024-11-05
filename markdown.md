@@ -115,8 +115,10 @@ that produces: this is a link to the [EMM](https://emm.icm.csic.es) website
 Similarly, you can add an image like this:  
 
 ```
-![alt text](image.jpg)
+![alt text](https://github.com/pablo-icm/emm/blob/main/static/images/navbar.jpg)
 ```
 
 Where image.jpg is a URL or a path in the project directory structure.
+
+![alt text](https://github.com/pablo-icm/emm/blob/main/static/images/navbar.jpg)
 
