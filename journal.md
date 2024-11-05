@@ -28,7 +28,7 @@ You may add a `cite.bib` file for each one of your papers. This step is optional
 
 ## Edit an existing paper  
 
-Just navigate to the `index.md` or `cite.bib` file that you want to edit and click the "Edit" button at the upper right corner (pencil icon). After following the [publication template](https://github.com/pablo-icm/emm/wiki/journal/_edit#publication-template) guidelines, just click [commit](commitChanges) changes.  
+Just navigate to the `index.md` or `cite.bib` file that you want to edit and click the "Edit" button at the upper right corner (pencil icon). After following the [publication template](https://github.com/pablo-icm/emm/wiki/journal/#publication-template) guidelines, just click [commit](commitChanges) changes.  
 
 # Publication template
 
