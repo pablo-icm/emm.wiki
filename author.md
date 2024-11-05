@@ -8,6 +8,8 @@ The staff personal pages are in the `content/authors` folder. Each EMM member ha
 
 <br>
 
+## Change your profile information
+
 The default view is to see the different fields of the `_index.md` file in a table. You can see the raw code clicking on the `raw` button. If you want to edit an author profile you need to delect the `_index.md` file and click on the "Edit" button (a pencil in the upper right corner). 
 
 <br>
@@ -16,7 +18,7 @@ The default view is to see the different fields of the `_index.md` file in a tab
 
 <br><br>
 
-Add or edit the content of the file following the [author template guide](authorTemplate) and when you are done, click on `Commit changes` (green button).  
+Add or edit the content of the file following the [author template guide](https://github.com/pablo-icm/emm/wiki/author/_edit#author-template) and when you are done, click on `Commit changes` (green button).  
 
 <br>
 
@@ -38,6 +40,26 @@ After a few minuts, if there is no error in your code, your changes should be vi
 
 First you need to delete your `avatar.jpg` picture (if you had one). 
 
+<br>
+
+![delete picture](https://github.com/pablo-icm/emm/blob/main/static/images/wiki/delete-file.png)
+
+<br><br>
+
+[Commit](commitChanges) changes and now upload a new picture (remember that the picture name has to be "avatar.jpg" or "avatar.png"):  
+<br>
+![upload picture](https://github.com/pablo-icm/emm/blob/main/static/images/wiki/upload-file.png)
+
+<br><br>
+
+Drag and drop the file:  
+<br>
+
+![upload picture](https://github.com/pablo-icm/emm/blob/main/static/images/wiki/upload-file-2.png)
+
+<br><br>
+
+And [commit changes](commitChanges).
 
 
 # Author template
