@@ -10,7 +10,7 @@ The staff personal pages are in the `content/authors` folder. Each EMM member ha
 
 ## Change your profile information
 
-The default view is to see the different fields of the `_index.md` file in a table. You can see the raw code clicking on the `raw` button. If you want to edit an author profile you need to delect the `_index.md` file and click on the "Edit" button (a pencil in the upper right corner). 
+The default view is to see the different fields of the `_index.md` file in a table. You can see the raw code clicking on the `raw` button. If you want to edit an author profile you need to delete the `_index.md` file and click on the "Edit" button (a pencil in the upper right corner). 
 
 <br>
 
@@ -57,7 +57,7 @@ And [commit changes](commitChanges).
 
 Here you have a fairly self-explanatory template for your author profile. Things to note: 
 
-- Be aware of the spelling of your name if it has a middle name initial. At the moment, the dot is giving us problems, so use it only in the "Display name".  
+- Be aware of the spelling of your name if it has a middle name initial. Be consistent with your name spellin, mainly if you have a middle name or an initial followed with a period.  
 - The "weight" field is only to sort the user profiles alphabetically within their organizational group (see below). If you are adding a new profile, check the weigth of the profile that should be displayed before and add a higher number. At the moment, there's a gap of 10 numbers between all members, so as this parameter can be edited without having to change all the profile weights when adding someone new.   
 - You can add as many interest or Education lines following the format of the template, but try to write no more than 5 for each category.  
 - There is a "selected papers" section. This is a Markdown(markdown) section that you can use to highlight some of your more relevant contributions. It says selected papers, but it colud be something else, as it is somewhat a free text field. Nevertheless, try to keep it for your relevant scientific contributions that have no place in the full bio section (see below). You can remove this section if you want.  
@@ -65,19 +65,20 @@ Here you have a fairly self-explanatory template for your author profile. Things
 
 ```
 ---
-# Display name. This is how your name will be displayed. Your middle name initial may have a dot here. 
+# Display name. This is how your name will be displayed. Although it may differ from your name in the database, it is encouraged that you use the same spelling everywhere. 
 title: "Name I. lastName"
 
 # Full Name (for SEO)
-first_name: "Name I"
+first_name: "Name I."
 last_name: "Lastname"
 weight: "80"
 
-# Username (this should match the folder name and no middle name initials are allowed)
+# Username (this should match the folder name)
 authors:
 - "name-i-lastname"
 
-# Is this the primary user of the site?
+# Is this the primary user of the site? 
+# Don't touch
 superuser: "false"
 
 # Role/position (See below for possible options)
@@ -107,6 +108,7 @@ education:
       institution: "University Name"
       year: "2015"
 
+# Free section to highlight some contributions (not only papers). Edit at will but keep within the scope.
 selected_papers: |
    ### Selected papers
    - Wallace, Alfred Russel. 1855. On the law which has regulated the Introduction of New Species. Annals and Magazine of Natural History, including Zoology, Botany, and Geology 16: (September): 184-196.
@@ -148,7 +150,7 @@ user_groups:
   - "Staff scientists"
 ---
 
-Use the end of the file (note that this is below the 3 `---`) You can add your full bio, 
+Use the end of the file (note that this text is below the 3 `---`) You can add your full bio, 
 research interests, etc... Note that you don't have to use quotes ("") here and that you 
 can make use of all the markdown formatting for typeface, links, images, etc... 
 ```
