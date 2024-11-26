@@ -30,11 +30,7 @@ links:
 ## Things that may break the thesis record (and even the website)
 
 - The file begins and ends with a line that has 3 hyphens: `---`.
-- Add as many supervisors as you like, BUT they have to have each their own line, and have to be formatted exactly as their author profile name. At the moment, middle name or last name initials SHOULD NOT have a dot (`.`), it will be added automatically, but the dot in the publication record breaks the filtering option. It needs fixing some time.  For instance, you have to write
-```
-- Andrea G Bravo
-```
-and the website will ist her as `Andrea G. Bravo`. 
+- Add as many supervisors as you like, BUT they have to have each their own line.  
 - Always use quotes `"` in the title and in the abstract. Sometimes, markdown formatting codes can break the page when they are at the start or end of a line. You can use them in all the fields as a good practice.   
 - Publication_types should always be "thesis"  
 - Type should always be "phdthesis" (indexing issues that need to be fixed)
