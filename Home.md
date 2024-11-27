@@ -1,4 +1,4 @@
-# EMM site instructions for collaborators
+# EMM site instructions for Editors
 
 This website is built with HUGO with the 'research group' template, and hosted in github.io, it means that it can't be edited and managed through a graphical web interface (such as wordpress), but it is version-controlled with git and it makes it easier to be edited by multiple users. The content is stored in lightweight Hugo files and formatted with [markdown](markdown). Once the web is built, the different users/collaborators can add and edit files to create new content or modify the existing one directly in github.com or, if they want, in their local computer terminal (pushing the changes to github afterwards).   
 
