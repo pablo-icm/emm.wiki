@@ -120,5 +120,5 @@ Similarly, you can add an image like this:
 
 Where image.jpg is a URL or a path in the project directory structure.
 
-![alt text](https://github.com/pablo-icm/emm/blob/main/static/images/navbar.jpg)
+![alt text](https://github.com/pablo-icm/emm/blob/main/static/images/roseta-garcia.JPG)
 
