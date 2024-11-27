@@ -4,8 +4,6 @@ Project records follow the same logic and procedure as a [journal article](journ
 
 To add (or edit) a new project navigate to `content/project` and either add a new folder or edit the `index.md` file of the project record that you want to create/modify.  
 
-The publication type for thesis is `phdthesis`, and there are a  different set of fields that have to be added. The URL to the thesis document can be the one in Digital CSIC. 
-
 ## The current project template to use is: 
 
 ```
@@ -75,14 +73,37 @@ These areas of expertise and their large experience will support the implementat
 
 ```
 
-## Things that may break the project record (and even the website)
+## Project archive
+
+Older projects have their own page at [content/project-archive](https://github.com/pablo-icm/emm/tree/main/content/project-archive). Older projects have a different template that you can edit following the same logic as before: A folder for each project with an `index.md` file:  
+
+```
+---
+title: "Title of your project"
+authors:
+- "Name1 lastName1"
+- "Name2 lastName2"
+date: "2021-01-01"
+publishDate: "2021-01-01"
+publication_types:
+- "project"
+funding: "Funding agency name/acronym"
+start: "Start year"
+end: "End year"
+abstract: "Markdown text with your project abstract. This information will be showed when clicking in the project title at the main page"
+--- 
+
+```
+
+
+
+## Things that may break the project record or project-archive record (and even the website)
 
 - The file begins and ends with a line that has 3 hyphens: `---`.
 - Add as many authors as you like, BUT they have to have each their own line.  
-- Always use quotes `"` in the title and in the summary. Sometimes, markdown formatting codes can break the page when they are at the start or end of a line. You can use them in all the fields as a good practice.   
+- Always use quotes `"` in the title and in the summary/abstract. Sometimes, markdown formatting codes can break the page when they are at the start or end of a line. You can use them in all the fields as a good practice.   
 - `publishDate` refers to the date when a particular record was published in the website. Dates in the future will not be shown in the website until that date.  
 - If your project doesn't have a particular field you can leave it empty (between "").  
-
 
 
 
