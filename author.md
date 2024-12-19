@@ -77,6 +77,9 @@ weight: "80"
 authors:
 - "name-i-lastname"
 
+# Pronouns (optional). This will appear under your role/position section. Use `*` to show italics.
+pronouns: "*(they/them)*"
+
 # Is this the primary user of the site? 
 # Don't touch
 superuser: "false"
